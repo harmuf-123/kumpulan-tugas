@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Latihan Responsif</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+      background-color: aquamarine;
+    }
+
+    .layout {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .kolom {
+      background: #ddd;
+      padding: 20px;
+      flex: 1;
+    }
+
+    .unit-responsive {
+      width: 80vw;
+      height: 20vh;
+      background-color: #a0d2eb;
+      margin: 20px 0;
+    }
+
+    .media-query-text {
+      font-size: 16px;
+      color: black;
+    }
+
+    @media (min-width: 768px) {
+      .media-query-text {
+        font-size: 24px;
+        color: rgb(159, 159, 255);
+      }
+
+      .layout {
+        flex-direction: row;
+      }
+    }
+
+    .galeri {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .galeri img {
+      width: 100%;
+      height: auto;
+    }
+
+    @media (min-width: 768px) {
+      .galeri {
+        flex-direction: row;
+      }
+      .galeri img {
+        width: 33%;
+      }
+    }
+
+    .gambar-wrapper img.fixed {
+      width: 100px;
+    }
+
+    .gambar-wrapper img.responsive {
+      max-width: 100%;
+      height: auto;
+    }
+
+    .hanya-desktop {
+      display: none;
+    }
+
+    @media (min-width: 1024px) {
+      .hanya-desktop {
+        display: block;
+        background-color: lightgreen;
+        padding: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <h1>Latihan Responsive Web Design</h1>
+  <div class="layout">
+    <div class="kolom">Kolom 1 (30%)</div>
+    <div class="kolom">Kolom 2 (40%)</div>
+    <div class="kolom">Kolom 3 (30%)</div>
+  </div>
+
+  <div class="unit-responsive">Content</div>
+
+  <p class="media-query-text">Teks ini berubah ukuran dan warna tergantung perangkat</p>
+
+  <div class="galeri">
+    <img src="fs.png" alt="Gambar 1">
+    <img src="LOGO FLASHSOFT.jpg" alt="Gambar 2">
+    <img src="LOGO_FLASHSOFT-removebg-preview.png" alt="Gambar 3">
+  </div>
+
+  <div class="gambar-wrapper">
+    <h3>Gambar dengan width: 100px</h3>
+    <img src="fs.png" class="fixed" alt="Fixed Width">
+    <h3>Gambar dengan max-width: 100%</h3>
+    <img src="fs.png" class="responsive" alt="Responsive Image">
+  </div>
+
+  <div class="hanya-desktop">
+    Ini hanya tampil di layar besar (min-width: 1024px)
+  </div>
+
+</body>
+</html>

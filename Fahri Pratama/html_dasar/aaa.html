@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <title>Panda Boyss</title>
+  <style>
+     .form-container {
+      background-color: #ffffff;
+      padding: 30px;
+      max-width: 400px;
+      margin: 0 auto;
+      border-radius: 12px;
+      box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    }
+
+    .form-container h1 {
+      text-align: center;
+      color: #333;
+      margin-bottom: 20px;
+    }
+
+    label {
+      display: block;
+      margin-top: 15px;
+      font-weight: bold;
+      color: #555;
+    }
+
+    input[type="text1"],
+    textarea {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      box-sizing: border-box;
+    }
+
+    input[type="radio"] {
+      margin-top: 10px;
+    }
+
+    textarea {
+      resize: vertical;
+    }
+
+    input[type="submit"] {
+      background-color: #4CAF50;
+      color: white;
+      padding: 12px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      width: 100%;
+      margin-top: 20px;
+      font-size: 16px;
+    }
+
+    input[type="submit"]:hover {
+      background-color: #45a049;
+    }
+
+     body {
+      margin: 0;
+      font-family: sans-serif;
+    }
+
+    /* HEADER */
+    header {
+      background-color: #1e90ff;
+      padding: 15px;
+      color: white;
+      text-align: center;
+    }
+
+    /* NAVIGASI */
+    nav {
+      background-color: #333;
+      padding: 10px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #1e90ff;
+    }
+    article {
+  background-color: #ffffff;
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+}
+
+article h2 {
+  color: #1e90ff;
+  margin-bottom: 15px;
+  font-size: 28px;
+}
+
+article p {
+  color: #444;
+  line-height: 1.7;
+  font-size: 16px;
+  margin-bottom: 16px;
+}
+
+article .author {
+  margin-top: 20px;
+  font-style: italic;
+  font-size: 14px;
+  color: #888;
+  border-top: 1px solid #eee;
+  padding-top: 10px;
+}
+  aside {
+      flex: 1;
+      background-color: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    aside h3 {
+      margin-top: 0;
+      color: #333;
+    }
+
+    aside ul {
+      padding-left: 20px;
+    }
+
+    aside ul li {
+      margin-bottom: 10px;
+    }
+
+    aside a {
+      text-decoration: none;
+      color: #1e90ff;
+    }
+
+    aside a:hover {
+      text-decoration: underline;
+    }
+      footer {
+      background-color: #333;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+    }
+
+    footer p {
+      margin: 5px 0;
+    }
+
+    .footer-links a {
+      color: #1e90ff;
+      text-decoration: none;
+      margin: 0 10px;
+      font-weight: bold;
+    }
+
+    .footer-links a:hover {
+      text-decoration: underline;
+    }
+    
+    </style>
+</head>
+<body>
+
+  <h1>PANDA BOYSS</h1>
+
+  <!-- Daftar Tidak Berurutan -->
+  <ul>
+    <li>aokdowawok</li>
+    <li>aojdowjaojdja</li>
+    <li>iwhdidhaihdad</li>
+  </ul>
+
+  <!-- Daftar Berurutan -->
+  <ol>
+    <li>aokdowawok</li>
+    <li>aojdowjaojdja</li>
+    <li>iwhdidhaihdad</li>
+  </ol>
+
+  <!-- Tabel -->
+  <table border="1">
+    <tr>
+      <th>baim</th>
+      <th>12</th>
+      <th>ahddwha</th>
+    </tr>
+    <tr>
+      <td>12</td>
+      <td>adadd</td>
+      <td>dadadada</td>
+    </tr>
+  </table>
+
+  <br>
+
+  <!-- Input Form Sederhana -->
+  <input type="text" placeholder="Nama"><br>
+  <input type="password" placeholder="Password"><br>
+  <button type="submit">Tekan</button>
+
+  <br><br>
+
+   <div class="form-container">
+    <h1>Daftar</h1>
+    <form action="#">
+      <label for="nama">Nama</label>
+      <input type="text1" name="nama" id="nama" placeholder="Masukkan nama kamu">
+
+      <label>Apakah kamu laki-laki?</label>
+      <input type="radio" name="gender" value="laki"> Ya
+
+      <label for="pesan">Pesan</label>
+      <textarea id="pesan" rows="4" placeholder="Tulis pesan kamu..."></textarea>
+
+      <input type="submit" value="Kirim">
+    </form>
+</div>  
+  <header>
+    <h1>HEADER</h1>
+    <nav>
+      <a href="#">a</a>
+      <a href="#">b</a>
+      <a href="#">c</a>
+      <a href="#">d</a>
+    </nav>
+  </header>
+   <main style="padding: 30px;">
+    <h1>Selamat Datang di Website PANDA BOYSS</h1>
+    <p>Ini adalah halaman contoh dengan navigasi.</p>
+  </main>
+    <section>
+    <div class="section-content">
+      <h2>Tentang Kami</h2>
+      <p>
+       Lorem ipsum dolor sit amet consectetur adipisicing elit. Quas numquam corrupti tempore quaerat, sequi, adipisci porro dicta assumenda nulla accusamus veniam asperiores culpa, mollitia nam laborum dolor autem placeat perspiciatis.
+      </p>
+    </div>
+  </section>
+  <article>
+    <h2>MAKAN ENAK TAU</h2>
+    <p>
+     MAKAN MKAN MKAN MKAN MKAN MKMAN
+    </p>
+    <p>
+    TIDUR TIDUR TIDUR
+
+    </p>
+    <div class="author">Ditulis oleh: PandaBoyss Team</div>
+  </article>
+  <aside>
+      <h3>Artikel Terkait</h3>
+      <ul>
+        <li><a href="#">Apa Itu AI?</a></li>
+        <li><a href="#">Teknologi di Tahun 2025</a></li>
+        <li><a href="#">Peluang Karier di Bidang IT</a></li>
+      </ul>
+    </aside>
+  </main>
+    <footer>
+    <p>&copy; 2025 Panda Boyss. All rights reserved.</p>
+  >
+    </div>
+  </footer>
+</body>
+</html>
